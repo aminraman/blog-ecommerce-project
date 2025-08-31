@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --soft-rose: #F7DADA;
+  --warm-beige: #F6EDE6;
+  --deep-plum: #6F2B6E;
+  --muted-taupe: #6B5B5B;
+  --soft-gold: #E8C8A0;
+}
+
+.bg-warm-beige { background-color: var(--warm-beige); }
+.text-deep-plum { color: var(--deep-plum); }
+.text-muted-taupe { color: var(--muted-taupe); }
+.border-deep-plum { border-color: var(--deep-plum); }
+
+.font-playfair { font-family: "Playfair Display", serif; }
